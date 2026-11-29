@@ -16,10 +16,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-08-18T09:37:35Z",
-            "open_issues": 352,
+            "open_issues": 355,
             "owner": "not-fl3",
             "repo": "macroquad",
-            "stars": 4739,
+            "stars": 4742,
             "topics": [
               "android",
               "game-engine",
@@ -1350,7 +1350,7 @@
             "open_issues": 19,
             "owner": "naia-lib",
             "repo": "naia",
-            "stars": 1189,
+            "stars": 1188,
             "topics": []
           },
           "first_seen": "2026-08-28T11:12:55.348Z"
@@ -2199,7 +2199,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:32:51.975Z",
+    "last_updated": "2026-11-29T07:07:11.937Z",
     "original_repository_info": {
       "archived": false,
       "description": "▦⧉⊞□ A curated list of links to miniquad/macroquad-related code & resources",
@@ -2208,7 +2208,7 @@
       "language": null,
       "license": null,
       "last_commit": "2025-08-11T15:19:15Z",
-      "open_issues": 4,
+      "open_issues": 5,
       "owner": "ozkriff",
       "repo": "awesome-quads",
       "stars": 261,
