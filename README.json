@@ -19,7 +19,7 @@
             "open_issues": 355,
             "owner": "not-fl3",
             "repo": "macroquad",
-            "stars": 4747,
+            "stars": 4750,
             "topics": [
               "android",
               "game-engine",
@@ -1350,7 +1350,7 @@
             "open_issues": 19,
             "owner": "naia-lib",
             "repo": "naia",
-            "stars": 1188,
+            "stars": 1189,
             "topics": []
           },
           "first_seen": "2026-08-28T11:12:55.348Z"
@@ -2199,7 +2199,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T15:51:25.285Z",
+    "last_updated": "2026-12-02T21:21:56.560Z",
     "original_repository_info": {
       "archived": false,
       "description": "▦⧉⊞□ A curated list of links to miniquad/macroquad-related code & resources",
